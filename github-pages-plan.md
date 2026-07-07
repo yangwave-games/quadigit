@@ -1,7 +1,7 @@
 # GitHub Pages Plan — Quadigit
 
-Deploy target: `https://quadigit.github.io/`
-Recommended source folder: repository root, because this is a user/org GitHub Pages repository.
+Deploy target: `https://yangwave-games.github.io/quadigit/`
+Recommended source folder: repository root, because this is a GitHub Pages project repository named `quadigit`.
 Avoid using `docs/` as the Pages source because this repository already uses `docs/` for internal product/design documents.
 
 Current app snapshot used by this plan:
@@ -31,15 +31,15 @@ Current app snapshot used by this plan:
 
 | Page | Path | Purpose |
 |------|------|---------|
-| Landing | `/` or `/index.html` | Public product page with app overview and store links. |
-| Privacy | `/privacy/` | Store-submission privacy policy for AdMob + local data. |
+| Landing | `/quadigit/` or `/quadigit/index.html` | Public product page with app overview and store links. |
+| Privacy | `/quadigit/privacy/` | Store-submission privacy policy for AdMob + local data. |
 
 ### Optional Later Pages
 
 | Page | Path | When to add |
 |------|------|-------------|
-| Support | `/support/` | Add when store listings need a dedicated support URL. |
-| Press kit | `/press/` | Add after screenshots/icons/copy are finalized. |
+| Support | `/quadigit/support/` | Add when store listings need a dedicated support URL. |
+| Press kit | `/quadigit/press/` | Add after screenshots/icons/copy are finalized. |
 
 ---
 
@@ -103,7 +103,7 @@ Design notes:
 - `<title>Quadigit — Crack the 4-digit code</title>`
 - Description EN: `Quadigit is a lateral-thinking puzzle game where every answer is a 4-digit code.`
 - Description VI: `Mã 4 Số là game giải đố tư duy sáng tạo, nơi mỗi đáp án là một mã 4 chữ số.`
-- Canonical: `https://quadigit.github.io/`
+- Canonical: `https://yangwave-games.github.io/quadigit/`
 - Open Graph image: use app icon/hero image when available.
 
 ### Navigation
@@ -166,7 +166,7 @@ Do not claim:
 
 ### Footer
 
-- Privacy Policy link: `/privacy/`
+- Privacy Policy link: `/quadigit/privacy/`
 - Contact: `ngtrieu.99@gmail.com`
 - Copyright: `© 2026 Yangwave Games. All rights reserved.`
 
@@ -293,7 +293,7 @@ Email: `ngtrieu.99@gmail.com`
 - Static pages only: no build framework required unless the site grows.
 - Inline CSS/JS is acceptable for the first version.
 - No analytics script by default.
-- Internal links should target the root domain paths such as `/`, `/#features`, and `/privacy/`.
+- Internal links should either be relative or include the GitHub Pages project base path `/quadigit/`.
 - Use `lang` and `data-lang` attributes for bilingual copy.
 - Respect `prefers-reduced-motion` for glow/floating animations.
 - Add `404.html` only if routing becomes more complex.
@@ -304,7 +304,7 @@ Email: `ngtrieu.99@gmail.com`
 
 ## App Integration Follow-Up
 
-After `/privacy/` is live:
+After `/quadigit/privacy/` is live:
 
 1. Add a privacy route or external URL handler in Flutter.
 2. Change `AppConstants.privacyEnabled` from `false` to `true`.

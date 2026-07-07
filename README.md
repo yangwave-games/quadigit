@@ -4,8 +4,8 @@ Static GitHub Pages site for **Quadigit** / **Ma 4 So**, a bilingual 4-digit cod
 
 ## Public URLs
 
-- Landing page: <https://quadigit.github.io/>
-- Privacy policy: <https://quadigit.github.io/privacy/>
+- Landing page: <https://yangwave-games.github.io/quadigit/>
+- Privacy policy: <https://yangwave-games.github.io/quadigit/privacy/>
 
 ## Structure
 
@@ -18,7 +18,7 @@ scripts/site.js         # Language toggle
 github-pages-plan.md    # Product and publishing notes
 ```
 
-The site is published from the repository root. Do not publish from `docs/` or the old `/quadigit/` base path.
+The site is published from the repository root as a GitHub Pages project site under the `/quadigit/` base path. Do not publish from `docs/`.
 
 ## Local Preview
 
