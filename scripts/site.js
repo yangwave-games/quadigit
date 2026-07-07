@@ -1,6 +1,11 @@
 (function () {
   const root = document.documentElement;
 
+  function languageFromQuery() {
+    const lang = new URLSearchParams(window.location.search).get("lang");
+    return lang === "vi" || lang === "en" ? lang : "en";
+  }
+
   function setLanguage(lang) {
     root.dataset.lang = lang === "vi" ? "vi" : "en";
     root.lang = root.dataset.lang;
@@ -18,5 +23,5 @@
     link.addEventListener("click", (event) => event.preventDefault());
   });
 
-  setLanguage(root.dataset.lang || "en");
+  setLanguage(languageFromQuery());
 })();
