@@ -2,21 +2,30 @@
 <html lang="en" data-lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Privacy Policy — Quadigit</title>
     <meta name="description" content="Privacy Policy for Quadigit, a bilingual 4-digit code puzzle game.">
     <link rel="canonical" href="https://yangwave-games.github.io/quadigit/privacy/">
-    <link rel="icon" href="../assets/icon.png">
-    <link rel="stylesheet" href="../styles/site.css">
+    <link rel="icon" href="../assets/icon.webp?v=20260707">
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var embed = params.get("embed");
+        if (embed === "1" || embed === "true" || embed === "app" || params.get("view") === "app") {
+          document.documentElement.classList.add("embedded-policy");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="../styles/site.css?v=20260707b">
   </head>
-  <body>
+  <body class="privacy-page">
     <header class="site-header">
       <nav class="nav shell" aria-label="Main navigation">
-        <a class="brand" href="../" aria-label="Quadigit home"><span class="brand-mark">4</span><span>QUADIGIT</span></a>
+        <a class="brand" href="../" aria-label="Quadigit home"><img class="brand-logo" src="../assets/icon.webp?v=20260707" width="38" height="38" alt=""><span>QUADIGIT</span></a>
         <div class="nav-links">
-          <a href="../#features">Features</a>
-          <a href="../#how-to-play">How to Play</a>
-          <a href="./">Privacy</a>
+          <a href="../#features"><span data-i18n="en">Features</span><span data-i18n="vi">Tính năng</span></a>
+          <a href="../#how-to-play"><span data-i18n="en">How to Play</span><span data-i18n="vi">Cách chơi</span></a>
+          <a href="./"><span data-i18n="en">Privacy</span><span data-i18n="vi">Quyền riêng tư</span></a>
         </div>
         <div class="lang-toggle" aria-label="Language">
           <button type="button" data-set-lang="en">EN</button>
@@ -25,7 +34,7 @@
       </nav>
     </header>
 
-    <main class="shell">
+    <main class="shell policy-main">
       <section class="policy-hero">
         <p class="eyebrow">Quadigit</p>
         <h1 data-i18n="en">Privacy Policy</h1>
@@ -36,14 +45,15 @@
 
       <div class="policy-layout">
         <aside class="policy-toc" aria-label="Policy sections">
-          <a href="#collect">Information</a>
-          <a href="#local">Local Storage</a>
-          <a href="#device">Device Data</a>
-          <a href="#ads">Advertising</a>
-          <a href="#tracking">ATT / Ad ID</a>
-          <a href="#payments">Payments</a>
-          <a href="#children">Children</a>
-          <a href="#contact">Contact</a>
+          <a href="#collect"><span data-i18n="en">Information</span><span data-i18n="vi">Thông tin</span></a>
+          <a href="#local"><span data-i18n="en">Local Storage</span><span data-i18n="vi">Lưu trữ cục bộ</span></a>
+          <a href="#device"><span data-i18n="en">Device Data</span><span data-i18n="vi">Dữ liệu thiết bị</span></a>
+          <a href="#ads"><span data-i18n="en">Advertising</span><span data-i18n="vi">Quảng cáo</span></a>
+          <a href="#tracking"><span data-i18n="en">ATT / Ad ID</span><span data-i18n="vi">ATT / Mã quảng cáo</span></a>
+          <a href="#payments"><span data-i18n="en">Payments</span><span data-i18n="vi">Thanh toán</span></a>
+          <a href="#children"><span data-i18n="en">Children</span><span data-i18n="vi">Trẻ em</span></a>
+          <a href="#deletion"><span data-i18n="en">Data Deletion</span><span data-i18n="vi">Xoá dữ liệu</span></a>
+          <a href="#contact"><span data-i18n="en">Contact</span><span data-i18n="vi">Liên hệ</span></a>
         </aside>
 
         <div>
@@ -71,8 +81,8 @@
           <section class="policy-card" id="ads">
             <h2 data-i18n="en">4. Advertising</h2>
             <h2 data-i18n="vi">4. Quảng Cáo</h2>
-            <p data-i18n="en">Quadigit uses Google AdMob to show banner ads in level select, interstitial ads after level completion at a configured frequency, and rewarded ads for hints or skips. Google and its partners may collect or receive information such as device identifiers, Advertising ID or IDFA when available, IP address, approximate location, ad interactions, diagnostics, and app usage data according to Google's policies.</p>
-            <p data-i18n="vi">Quadigit sử dụng Google AdMob để hiển thị quảng cáo banner trong danh sách màn, quảng cáo toàn màn hình sau khi hoàn thành màn theo tần suất được cấu hình, và quảng cáo thưởng cho gợi ý hoặc bỏ qua. Google và các đối tác có thể thu thập hoặc nhận thông tin như mã định danh thiết bị, Advertising ID hoặc IDFA khi khả dụng, địa chỉ IP, vị trí tương đối, tương tác quảng cáo, chẩn đoán và dữ liệu sử dụng ứng dụng theo chính sách của Google.</p>
+            <p data-i18n="en">Quadigit uses Google AdMob to show banner ads in level select, interstitial ads after level completion at a configured frequency, and rewarded ads for hints or skips. The Google Mobile Ads SDK may automatically collect and share data such as IP address, user product interactions, diagnostic information, device identifiers, account identifiers, Advertising ID, or IDFA when available. Google uses this data for advertising, analytics, and fraud prevention according to Google's policies.</p>
+            <p data-i18n="vi">Quadigit sử dụng Google AdMob để hiển thị quảng cáo banner trong danh sách màn, quảng cáo toàn màn hình sau khi hoàn thành màn theo tần suất được cấu hình, và quảng cáo thưởng cho gợi ý hoặc bỏ qua. Google Mobile Ads SDK có thể tự động thu thập và chia sẻ dữ liệu như địa chỉ IP, tương tác của người dùng với sản phẩm, thông tin chẩn đoán, mã định danh thiết bị, mã định danh tài khoản, Advertising ID hoặc IDFA khi khả dụng. Google dùng dữ liệu này cho quảng cáo, phân tích và chống gian lận theo chính sách của Google.</p>
             <p><a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://support.google.com/admob/answer/6128543">Google AdMob privacy information</a></p>
           </section>
 
@@ -104,17 +114,24 @@
             <p data-i18n="vi">Quadigit không hướng đến trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em. Ứng dụng có thể hiển thị quảng cáo qua Google AdMob.</p>
           </section>
 
+          <section class="policy-card" id="deletion">
+            <h2 data-i18n="en">9. Data Deletion</h2>
+            <h2 data-i18n="vi">9. Xoá Dữ Liệu</h2>
+            <p data-i18n="en">Gameplay progress is stored locally on your device. You can delete local gameplay data by clearing the app's storage in your device settings or by uninstalling the app. Data handled by Google AdMob is managed under Google's privacy controls and policies.</p>
+            <p data-i18n="vi">Tiến trình chơi được lưu cục bộ trên thiết bị của bạn. Bạn có thể xoá dữ liệu chơi cục bộ bằng cách xoá dữ liệu ứng dụng trong phần cài đặt thiết bị hoặc gỡ cài đặt ứng dụng. Dữ liệu do Google AdMob xử lý được quản lý theo các công cụ kiểm soát quyền riêng tư và chính sách của Google.</p>
+          </section>
+
           <section class="policy-card">
-            <h2 data-i18n="en">9. Changes</h2>
-            <h2 data-i18n="vi">9. Thay Đổi</h2>
+            <h2 data-i18n="en">10. Changes</h2>
+            <h2 data-i18n="vi">10. Thay Đổi</h2>
             <p data-i18n="en">We may update this policy from time to time. The updated version will be posted on this page with a new "Last updated" date.</p>
             <p data-i18n="vi">Chúng tôi có thể cập nhật chính sách này theo thời gian. Phiên bản mới sẽ được đăng tại trang này cùng ngày cập nhật mới.</p>
           </section>
 
           <section class="policy-card" id="contact">
-            <h2 data-i18n="en">10. Contact</h2>
-            <h2 data-i18n="vi">10. Liên Hệ</h2>
-            <p>Email: <a href="mailto:ngtrieu.99@gmail.com">ngtrieu.99@gmail.com</a></p>
+            <h2 data-i18n="en">11. Contact</h2>
+            <h2 data-i18n="vi">11. Liên Hệ</h2>
+            <p>Email: <a href="mailto:duongtrieu270799@gmail.com">duongtrieu270799@gmail.com</a></p>
           </section>
         </div>
       </div>
@@ -125,11 +142,11 @@
         <p>© 2026 Yangwave Games. All rights reserved.</p>
         <div class="footer-links">
           <a href="../">Quadigit</a>
-          <a href="mailto:ngtrieu.99@gmail.com">ngtrieu.99@gmail.com</a>
+          <a href="mailto:duongtrieu270799@gmail.com">duongtrieu270799@gmail.com</a>
         </div>
       </div>
     </footer>
 
-    <script src="../scripts/site.js" defer></script>
+    <script src="../scripts/site.js?v=20260707b" defer></script>
   </body>
 </html>

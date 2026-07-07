@@ -52,7 +52,7 @@ index.html
 privacy/
   index.html
 assets/
-  icon.png
+  icon.webp
   hero.webp
   screenshot-menu.webp
   screenshot-level.webp
@@ -167,7 +167,7 @@ Do not claim:
 ### Footer
 
 - Privacy Policy link: `/quadigit/privacy/`
-- Contact: `ngtrieu.99@gmail.com`
+- Contact: `duongtrieu270799@gmail.com`
 - Copyright: `© 2026 Yangwave Games. All rights reserved.`
 
 ---
@@ -178,7 +178,7 @@ Do not claim:
 
 - `<title>Privacy Policy — Quadigit</title>`
 - Last updated: `July 6, 2026`
-- Contact: `ngtrieu.99@gmail.com`
+- Contact: `duongtrieu270799@gmail.com`
 
 ### Required Claims
 
@@ -229,10 +229,10 @@ Một số câu đố sử dụng trạng thái thiết bị như pin, giờ hi�
 #### 4. Advertising / Quảng cáo
 
 EN:
-Quadigit uses Google AdMob to show banner, interstitial, and rewarded ads. Google and its partners may collect or receive information such as device identifiers, Advertising ID/IDFA when available, IP address, approximate location, ad interactions, diagnostics, and app usage data according to Google's policies.
+Quadigit uses Google AdMob to show banner, interstitial, and rewarded ads. The Google Mobile Ads SDK may automatically collect and share data such as IP address, user product interactions, diagnostic information, device identifiers, account identifiers, Advertising ID, or IDFA when available. Google uses this data for advertising, analytics, and fraud prevention according to Google's policies.
 
 VI:
-Quadigit sử dụng Google AdMob để hiển thị quảng cáo banner, quảng cáo toàn màn hình và quảng cáo thưởng. Google và các đối tác có thể thu thập hoặc nhận thông tin như mã định danh thiết bị, Advertising ID/IDFA khi khả dụng, địa chỉ IP, vị trí tương đối, tương tác quảng cáo, chẩn đoán và dữ liệu sử dụng ứng dụng theo chính sách của Google.
+Quadigit sử dụng Google AdMob để hiển thị quảng cáo banner, quảng cáo toàn màn hình và quảng cáo thưởng. Google Mobile Ads SDK có thể tự động thu thập và chia sẻ dữ liệu như địa chỉ IP, tương tác của người dùng với sản phẩm, thông tin chẩn đoán, mã định danh thiết bị, mã định danh tài khoản, Advertising ID hoặc IDFA khi khả dụng. Google dùng dữ liệu này cho quảng cáo, phân tích và chống gian lận theo chính sách của Google.
 
 Link to:
 - Google Privacy Policy: `https://policies.google.com/privacy`
@@ -282,9 +282,15 @@ We may update this policy from time to time. The updated version will be posted 
 VI:
 Chúng tôi có thể cập nhật chính sách này theo thời gian. Phiên bản mới sẽ được đăng tại trang này cùng ngày cập nhật mới.
 
-#### 10. Contact / Liên hệ
+#### 9. Data Deletion / Xoá dữ liệu
 
-Email: `ngtrieu.99@gmail.com`
+Gameplay progress is stored locally on your device. You can delete local gameplay data by clearing the app's storage in your device settings or by uninstalling the app. Data handled by Google AdMob is managed under Google's privacy controls and policies.
+
+Tiến trình chơi được lưu cục bộ trên thiết bị của bạn. Bạn có thể xoá dữ liệu chơi cục bộ bằng cách xoá dữ liệu ứng dụng trong phần cài đặt thiết bị hoặc gỡ cài đặt ứng dụng. Dữ liệu do Google AdMob xử lý được quản lý theo các công cụ kiểm soát quyền riêng tư và chính sách của Google.
+
+#### 11. Contact / Liên hệ
+
+Email: `duongtrieu270799@gmail.com`
 
 ---
 
