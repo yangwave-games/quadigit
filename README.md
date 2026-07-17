@@ -1,6 +1,6 @@
 # Quadigit Website
 
-Static GitHub Pages site for **Quadigit** / **Ma 4 So**, a bilingual 4-digit code puzzle game by Yangwave Games.
+Static GitHub Pages site for **Quadigit** / **Mã 4 Số**, a bilingual 4-digit code puzzle game by Yangwave Games.
 
 ## Public URLs
 

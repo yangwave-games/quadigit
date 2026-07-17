@@ -108,7 +108,7 @@ Design notes:
 
 ### Navigation
 
-- Logo: `QUADIGIT`
+- Logo EN: `QUADIGIT`; Logo VI: `MÃ 4 SỐ`
 - Links: Features, How to Play, Privacy
 - Language toggle: `EN / VI`
 
@@ -208,7 +208,7 @@ EN:
 Quadigit does not require an account, login, name, email address, or profile. The app stores gameplay data locally on your device, including progress, skipped levels, hints, coins, language, volume settings, content-version acknowledgement, and last played level.
 
 VI:
-Quadigit không yêu cầu tài khoản, đăng nhập, tên, email hoặc hồ sơ người dùng. Ứng dụng lưu dữ liệu chơi cục bộ trên thiết bị, gồm tiến trình, màn đã bỏ qua, gợi ý, coin, ngôn ngữ, âm lượng, phiên bản nội dung đã xác nhận và màn chơi gần nhất.
+Mã 4 Số không yêu cầu tài khoản, đăng nhập, tên, email hoặc hồ sơ người dùng. Ứng dụng lưu dữ liệu chơi cục bộ trên thiết bị, gồm tiến trình, màn đã bỏ qua, gợi ý, coin, ngôn ngữ, âm lượng, phiên bản nội dung đã xác nhận và màn chơi gần nhất.
 
 #### 2. Local Storage / Lưu trữ cục bộ
 
@@ -232,7 +232,7 @@ EN:
 Quadigit uses Google AdMob to show banner, interstitial, and rewarded ads. The Google Mobile Ads SDK may automatically collect and share data such as IP address, user product interactions, diagnostic information, device identifiers, account identifiers, Advertising ID, or IDFA when available. Google uses this data for advertising, analytics, and fraud prevention according to Google's policies.
 
 VI:
-Quadigit sử dụng Google AdMob để hiển thị quảng cáo banner, quảng cáo toàn màn hình và quảng cáo thưởng. Google Mobile Ads SDK có thể tự động thu thập và chia sẻ dữ liệu như địa chỉ IP, tương tác của người dùng với sản phẩm, thông tin chẩn đoán, mã định danh thiết bị, mã định danh tài khoản, Advertising ID hoặc IDFA khi khả dụng. Google dùng dữ liệu này cho quảng cáo, phân tích và chống gian lận theo chính sách của Google.
+Mã 4 Số sử dụng Google AdMob để hiển thị quảng cáo banner, quảng cáo toàn màn hình và quảng cáo thưởng. Google Mobile Ads SDK có thể tự động thu thập và chia sẻ dữ liệu như địa chỉ IP, tương tác của người dùng với sản phẩm, thông tin chẩn đoán, mã định danh thiết bị, mã định danh tài khoản, Advertising ID hoặc IDFA khi khả dụng. Google dùng dữ liệu này cho quảng cáo, phân tích và chống gian lận theo chính sách của Google.
 
 Link to:
 - Google Privacy Policy: `https://policies.google.com/privacy`
@@ -262,7 +262,7 @@ EN:
 This release does not include in-app purchases, paid subscriptions, or paid unlocks. Quadigit does not collect or store payment card information.
 
 VI:
-Bản phát hành này không bao gồm mua trong ứng dụng, gói đăng ký trả phí hoặc mở khóa trả phí. Quadigit không thu thập hoặc lưu thông tin thẻ thanh toán.
+Bản phát hành này không bao gồm mua trong ứng dụng, gói đăng ký trả phí hoặc mở khóa trả phí. Mã 4 Số không thu thập hoặc lưu thông tin thẻ thanh toán.
 
 Update this section only if a future release adds real in-app purchase.
 
@@ -272,7 +272,7 @@ EN:
 Quadigit is not directed to children under 13. We do not knowingly collect personal information from children. The app may show ads through Google AdMob.
 
 VI:
-Quadigit không hướng đến trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em. Ứng dụng có thể hiển thị quảng cáo qua Google AdMob.
+Mã 4 Số không hướng đến trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em. Ứng dụng có thể hiển thị quảng cáo qua Google AdMob.
 
 #### 9. Changes / Thay đổi
 
