@@ -132,9 +132,9 @@ Visual:
 - Use a phone screenshot/mock showing the actual app layout: menu, level select, or level screen.
 
 CTA buttons:
-- `App Store` link: `#` until published.
+- `App Store` link: `https://apps.apple.com/us/app/quadigit/id6789140762`.
 - `Google Play` link: `#` until published.
-- Disable or label as `Coming soon` if store URLs are not ready.
+- Disable or label store buttons as `Coming soon` only when that store URL is not ready.
 
 ### Features
 
@@ -304,7 +304,7 @@ Email: `duongtrieu270799@gmail.com`
 - Respect `prefers-reduced-motion` for glow/floating animations.
 - Add `404.html` only if routing becomes more complex.
 - Compress screenshots to WebP.
-- Make store buttons visibly disabled or say `Coming soon` until real store URLs exist.
+- Make store buttons visibly disabled or say `Coming soon` until each store's real URL exists.
 
 ---
 

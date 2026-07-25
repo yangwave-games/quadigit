@@ -35,7 +35,7 @@ Then open:
 
 ## Release Notes
 
-- Store links are intentionally marked `Coming soon` until real App Store and Google Play URLs are available.
+- App Store link is live: <https://apps.apple.com/us/app/quadigit/id6789140762>. Google Play remains marked `Coming soon` until its URL is available.
 - Public copy should claim **40 playable levels** for this release.
 - Do not claim paid unlocks, subscriptions, no ads, or 64 playable levels in public release copy.
 - Privacy copy must continue to mention AdMob, local Hive CE storage, device/sensor gameplay data, ATT/IDFA, Android Advertising ID, no custom backend, and no in-app purchases in this release.
