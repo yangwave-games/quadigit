@@ -133,7 +133,7 @@ Visual:
 
 CTA buttons:
 - `App Store` link: `https://apps.apple.com/us/app/quadigit/id6789140762`.
-- `Google Play` link: `#` until published.
+- `Google Play` link: `https://play.google.com/store/apps/details?id=com.yangwave.games.quadigit`.
 - Disable or label store buttons as `Coming soon` only when that store URL is not ready.
 
 ### Features
