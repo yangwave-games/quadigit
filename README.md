@@ -37,5 +37,5 @@ Then open:
 
 - App Store link is live: <https://apps.apple.com/us/app/quadigit/id6789140762>. Google Play link is live: <https://play.google.com/store/apps/details?id=com.yangwave.games.quadigit>.
 - Public copy should claim **40 playable levels** for this release.
-- Do not claim paid unlocks, subscriptions, no ads, or 64 playable levels in public release copy.
-- Privacy copy must continue to mention AdMob, local Hive CE storage, device/sensor gameplay data, ATT/IDFA, Android Advertising ID, no custom backend, and no in-app purchases in this release.
+- Do not claim subscriptions, a fully ad-free app for all users, or 64 playable levels in public release copy. Remove Ads is an optional one-time purchase from version 1.1.0.
+- Privacy copy must mention AdMob, local Hive CE storage, device/sensor gameplay data, ATT/IDFA, Android Advertising ID, no custom backend, and the optional Remove Ads purchase (store-processed, verified on device, record stored locally).
